@@ -70,6 +70,7 @@
 * [火柴](http://www.huochaipro.com/) （原：火莹酱）快速查找文件、打开应用程序、局域网秒传文件、局域网聊天... ![][Free Icon]
 * [DeepL](https://www.deepl.com/home) 人工智能语言辅助，DeepL 训练人工智能，来理解和翻译文本 ![][Free Icon]
 * [MindMaster](http://www.edrawsoft.cn/download/mindmaster/) 功能完善的思维导图软件，主题以及高级功能需要付费
+* [Lidless](https://github.com/Yang-YTY123/screen-off-keep-awake) 真正关闭笔记本内屏（背光断电，而非把亮度调到 0），电脑继续全速运行，整夜跑 AI/编译不中断；按任意键点亮，不锁屏。 ![][Free Icon] ![][OSS Icon]
 
 ### 输入法
 
