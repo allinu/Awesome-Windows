@@ -47,6 +47,7 @@
 * [网易云音乐](https://music.163.com/) 网易旗下的一款免费在线音乐播放软件，它的音乐评论很有趣，能够发现很多有故事的句子和人。![][Free Icon]
 * [foobar2000](https://www.foobar2000.org/) 可以自定义的音乐播放器，可以优秀的完成本地音乐的播放任务。![][Free Icon]
 * [QQ 音乐](https://y.qq.com/) 腾讯公司旗下的在线音乐软件 ![][AD Icon] ![][Free Icon]
+* [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) 从视频中提取 MP3 音频的 Windows 桌面工具，支持批量队列、失败重试和提取前剪辑。![][OSS Icon] ![][Free Icon]
   
 
 ### 影视
